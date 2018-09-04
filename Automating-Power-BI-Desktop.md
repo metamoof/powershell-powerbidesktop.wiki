@@ -1,5 +1,7 @@
 I'm obviously not the only person who's attempted to automate Power BI Desktop.
 
+I've placed some information as to what I think is happening over in [this comment on a question by @sio](https://github.com/metamoof/powershell-powerbidesktop/issues/3#issuecomment-418313579)
+
 # Power BI Desktop Powershell Modules
 * [PowerBIPS and PowerBIPS.Tools](https://github.com/DevScope/powerbi-powershell-modules) - serves as inspiration for these modules
 * [Storing and using information from a dynamic data source using PBI desktop](https://community.powerbi.com/t5/Desktop/Storing-and-using-information-from-a-dynamic-data-source-using/td-p/207293/page/2) - This page has a rather fully-fledged script that also serves as inspiration. The idea is that I can recreate that script decoupled from the Power BI Desktop interactions
