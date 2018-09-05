@@ -9,6 +9,9 @@ I've placed some information as to what I think is happening over in [this comme
 # Power BI Online Powershell Modules
 * [Official Microsoft Power BI Cmdlets](https://github.com/Microsoft/powerbi-powershell) - supposedly only for use with the online Power BI Service, but it may be possible to use some of them for Desktop, too, or at least learn enough about how Desktop is set up
 
+# Powerquery Stand-alone
+* This project appears to be [a wrapper around the PowerQuery SDK for .NET](https://github.com/gsimardnet/PowerQueryNet)
+
 Things to comment on:
 * [ ] Is there a way to Hide tables using SSAS commands?
   - could be useful for bodging unit testing
