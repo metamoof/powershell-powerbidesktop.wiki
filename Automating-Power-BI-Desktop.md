@@ -11,6 +11,7 @@ I've placed some information as to what I think is happening over in [this comme
 
 # Powerquery Stand-alone
 * This project appears to be [a wrapper around the PowerQuery SDK for .NET](https://github.com/gsimardnet/PowerQueryNet)
+* Microsoft have stated that they are [not going to do a standalone command](https://github.com/Microsoft/DataConnectors/issues/149)
 
 Things to comment on:
 * [ ] Is there a way to Hide tables using SSAS commands?
